@@ -8,5 +8,5 @@ Main window consists controls, PLD vacuum system schematic and webcam image from
 ![](https://github.com/akperuht/pldcontrol/blob/master/Images/PLDControl%20MainForm%20view.png)
 
 ## **Logfile viewing window**
-All serial communication messages and problems (apart from incoming measured data) is written to the logfile that can be viewed from Menu->Console
+All serial communication messages and problems (apart from incoming measured data) is written to the logfile that can be viewed from Communication->Console
 ![](https://github.com/akperuht/pldcontrol/blob/master/Images/PLDControl%20ConsoleWindow%20view.png)
